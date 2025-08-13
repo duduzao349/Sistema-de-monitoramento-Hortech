@@ -1,0 +1,7 @@
+numpy
+opencv-python
+pandas
+scikit-learn
+matplotlib
+# tflite-runtime is recommended on Raspberry Pi; install the appropriate wheel for your RPi OS/arch.
+# Example (Raspbian): pip install --extra-index-url https://google-coral.github.io/py-repo/ tflite_runtime
